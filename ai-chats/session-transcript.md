@@ -2,7 +2,7 @@
 
 - **Source:** Unedited verbatim export from Antigravity `transcript_full.jsonl`
 - **Conversation ID:** `86f0d7c9-c710-40f5-a5d8-92a41458a4d4`
-- **Note:** Captured immediately before the final audit summary response. Every user message and visible assistant reply below is reproduced verbatim without editing or reconstruction.
+- **Note:** Complete unedited export from Antigravity `transcript_full.jsonl`. Every user message and visible assistant reply below is reproduced verbatim without editing or reconstruction.
 
 ---
 
@@ -2042,3 +2042,318 @@ Until then, I am paused here waiting on that GitHub connection.
 ## User (2026-12-30T11:16:14Z)
 
 yes complete
+
+## Assistant (2026-12-30T11:16:45Z)
+
+I verified your GitHub authentication as `manuu555` and refreshed the `ai-chats/` exports (`134,859` bytes Markdown, zero security findings). Next, I am amending the local commit with the updated chat logs and creating the public repository `manuu555/filesure-company-search` on GitHub.
+
+---
+
+## Assistant (2026-12-30T11:17:06Z)
+
+Created the public repository at https://github.com/manuu555/filesure-company-search and finalized commit `c810a21`. Next, I am adding `origin` and pushing the `main` branch.
+
+---
+
+## Assistant (2026-12-30T11:17:39Z)
+
+Pushed `main` (`c810a21`) to `https://github.com/manuu555/filesure-company-search`. Next, I am confirming the GitHub repository visibility and creating the GitHub-linked Vercel project (`filesure-company-search`).
+
+---
+
+## Assistant (2026-12-30T11:19:14Z)
+
+Vercel built `dpl_9zP64wWy9V3nGcyrsYjz9ehQ3C3M` to `READY` from GitHub commit `c810a21` and disabled `ssoProtection` (`enabled: false`) so anyone can open the live site without signing in. Next, I am inspecting the Vercel build logs and verifying public HTTP access to the live app and `/data/companies.csv`.
+
+---
+
+## Assistant (2026-12-30T11:20:43Z)
+
+Running a live Chromium browser verification against https://filesure-company-search-lake.vercel.app/ to confirm rendering, CSV loading, CIN search, and zero runtime console errors; waiting for the check to complete.
+
+---
+
+## Assistant (2026-12-30T11:21:52Z)
+
+Your FileSure application is pushed to a public GitHub repository and deployed live on Vercel with the same GitHub-to-Vercel auto-deploy setup as `manoj-dhunuku-portfolio`.
+
+### Live Links
+- **Live App (Public, no sign-in required):** https://filesure-company-search-lake.vercel.app
+  - Alternate Vercel alias: https://filesure-company-search-manojdun215-gmailcoms-projects.vercel.app
+- **Public GitHub Repository:** https://github.com/manuu555/filesure-company-search
+
+### What Was Done & Verified
+1. **GitHub Setup (`manuu555/filesure-company-search`)**
+   - Refreshed [session-transcript.md](file:///C:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ai-chats/session-transcript.md) (`134,859` bytes) and `ai-chats/session-transcript.jsonl` (`Security findings: NONE` across `56` tracked files).
+   - Amended and pushed clean commit `c810a21` (`56 files changed`) on branch `main`, with `node_modules`, `dist`, `test-results`, and `.env*` excluded via [.gitignore](file:///C:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/.gitignore).
+   - Confirmed via `gh repo view` that visibility is `PUBLIC` (`isPrivate: false`) and default branch is `main`.
+
+2. **Vercel Project & Deployment (`filesure-company-search`)**
+   - Created project `filesure-company-search` (`prj_R9t3CxuTpEATc3TyUhcSrAxyxJdk`) under team `manojdun215-gmailcom's projects` (`team_YNyNf5NqtzfjLasAu2T2AhR9`), linked to `manuu555/filesure-company-search` on GitHub (`main` branch, `vite` framework).
+   - Production deployment `dpl_9zP64wWy9V3nGcyrsYjz9ehQ3C3M` reached `READY` (Vercel build completed in 17s, Vite bundle built in `4.11s`).
+   - Disabled Vercel Authentication (`ssoProtection.enabled: false`, `passwordProtection.enabled: false`) so anyone can open the live URL without signing in.
+   - `get_runtime_errors` (`since: 1h`) reported zero runtime errors.
+
+3. **Live Verification Results**
+   - `https://filesure-company-search-lake.vercel.app/` returned HTTP `200` (with `<title>` matching FileSure), and `https://filesure-company-search-manojdun215-gmailcoms-projects.vercel.app/` returned HTTP `200`.
+   - `https://filesure-company-search-lake.vercel.app/data/companies.csv` returned HTTP `200` (`61,117` bytes, `601` lines: header + 600 records).
+   - Headless Chrome verification on `https://filesure-company-search-lake.vercel.app/` confirmed heading `"Find any Indian company."`, `"600 verified records"`, exact CIN lookup (`U91543WB1991PTC100411` → `Quillon Agro India Private Limited`) with details modal showing previous name `Everline Foods Pvt Ltd`, misspelled search (`Chandka Textles` → `Chandika Textiles Private Limited` and URL `?q=Chandka+Textles`), and `errors: []`.
+
+*(Note: `ai-chats/session-transcript.md` reflects the session up to commit `c810a21` right before the GitHub/Vercel push commands; any later messages aren't inside that committed export unless you run one extra export/push.)*
+
+---
+
+## User (2026-12-30T11:40:30Z)
+
+give me the all UI image for this website give file like for uploading to chatgpt
+
+## Assistant (2026-12-30T11:42:10Z)
+
+Capturing all 12 desktop and mobile UI screenshots plus a combined overview collage from https://filesure-company-search-lake.vercel.app/; waiting for the capture task to finish.
+
+---
+
+## Assistant (2026-12-30T11:43:41Z)
+
+Updated the screenshot script to restore Table view before clearing filters and re-ran the capture across all desktop and mobile UI states; waiting for completion.
+
+---
+
+## Assistant (2026-12-30T11:45:30Z)
+
+Re-capturing crisp, balanced viewport screenshots across all 14 views plus the combined overview sheet; waiting for the script to finish.
+
+---
+
+## Assistant (2026-12-30T11:45:57Z)
+
+All live UI screenshots have been captured from https://filesure-company-search-lake.vercel.app (`consoleErrors: []`, `pageErrors: []`) and saved in `ui-screenshots/` for uploading directly to ChatGPT:
+
+### Best Single-File Uploads for ChatGPT
+- **All-in-One ZIP archive (all 15 PNGs, ~13.5 MB):** [filesure-ui-screenshots.zip](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ui-screenshots/filesure-ui-screenshots.zip)
+- **Single Combined Contact Sheet PNG (~1.09 MB):** [00-all-ui-overview-collage.png](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ui-screenshots/00-all-ui-overview-collage.png)
+
+### Individual Full-Resolution PNGs (`ui-screenshots/`)
+1. [01-desktop-hero-and-empty-light.png](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ui-screenshots/01-desktop-hero-and-empty-light.png) — Hero, Search Bar, Filters & Empty State (Light)
+2. [02-desktop-overview-and-footer-light.png](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ui-screenshots/02-desktop-overview-and-footer-light.png) — State Chart, 16-Segment Meter & Frosted Footer (Light)
+3. [03-desktop-hero-and-empty-dark.png](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ui-screenshots/03-desktop-hero-and-empty-dark.png) — Hero, Search Bar, Filters & Empty State (Dark)
+4. [04-desktop-overview-and-footer-dark.png](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ui-screenshots/04-desktop-overview-and-footer-dark.png) — State Chart, 16-Segment Meter & Frosted Footer (Dark)
+5. [05-desktop-search-suggestions.png](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ui-screenshots/05-desktop-search-suggestions.png) — Live Search Suggestions Dropdown
+6. [06-desktop-results-table.png](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ui-screenshots/06-desktop-results-table.png) — Desktop Results Table with Highlighted Matches
+7. [07-desktop-results-cards-and-filters.png](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ui-screenshots/07-desktop-results-cards-and-filters.png) — Cards View + Combined State & Status Filters
+8. [08-desktop-filters-dropdown-open.png](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ui-screenshots/08-desktop-filters-dropdown-open.png) — Frosted Glass State Dropdown Open
+9. [09-desktop-details-modal-light.png](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ui-screenshots/09-desktop-details-modal-light.png) — Centered Company Details Modal (Light)
+10. [10-desktop-details-modal-dark.png](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ui-screenshots/10-desktop-details-modal-dark.png) — Centered Company Details Modal (Dark)
+11. [11-desktop-no-results.png](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ui-screenshots/11-desktop-no-results.png) — No Results Recovery State
+12. [12-mobile-home-hero.png](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ui-screenshots/12-mobile-home-hero.png) — Mobile Home Hero & Filters (`390px`)
+13. [13-mobile-results-cards.png](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ui-screenshots/13-mobile-results-cards.png) — Mobile Responsive Result Cards (`390px`)
+14. [14-mobile-details-modal.png](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ui-screenshots/14-mobile-details-modal.png) — Mobile Company Details Modal (`390px`)
+
+*(Note: `ui-screenshots/` is kept local for your uploads and was not committed to GitHub.)*
+
+---
+
+## User (2026-12-30T11:52:43Z)
+
+next step
+
+## Assistant (2026-12-30T11:52:44Z)
+
+You already have the deployed live app and public GitHub repository ready. Here are the remaining steps to complete your submission:
+
+### 1. Finalize `ai-chats/` on GitHub
+- Right now, [session-transcript.md](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ai-chats/session-transcript.md) and `ai-chats/session-transcript.jsonl` on GitHub reflect everything up to commit `c810a21`.
+- If you also used **ChatGPT** (e.g. for review or feedback), export that full unedited conversation as a Markdown (`.md`) file into the `ai-chats` folder.
+- Before your final push, remove (or keep out of Git) the local `ui-screenshots/` folder if you don't want 15+ MB of images in the code repo, and let me know if you'd like me to do one final refresh of `ai-chats/` + `git push` to `main`.
+
+### 2. Record Your Walkthrough Video (5–10 minutes max)
+FileSure asks for a natural screen-share + camera walkthrough (not reading a script):
+- **Live demo on https://filesure-company-search-lake.vercel.app:**
+  - Empty state & Overview metrics (`600` records, 10 states, 4 statuses)
+  - Exact CIN + previous name match (`U91543WB1991PTC100411` → `Quillon Agro India Private Limited`, old name `Everline Foods Pvt Ltd`, Copy CIN inside modal)
+  - Typo tolerance & partial match (`Chandka Textles` → `Chandika Textiles Private Limited`, `Agro` highlighting + near-twins in table/cards)
+  - Combined filters (`Delhi` + `Active`) + light/dark toggle + mobile view (`390px`)
+  - No-results / long-input behavior (`xyzzqwertycompany` or >140 chars)
+- **Architecture trace (input → result):**
+  - CSV load once via [companyDataService.ts](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/src/services/companyDataService.ts) & [csvParser.ts](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/src/lib/csvParser.ts) → normalization in [normalize.ts](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/src/lib/normalize.ts) → 6-tier ranking (exact CIN → exact name → exact old name → partial → fuzzy name → fuzzy old name) in [searchEngine.ts](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/src/lib/searchEngine.ts) → state/URL sync in [useCompanySearch.ts](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/src/hooks/useCompanySearch.ts).
+- **Decisions & steering examples:**
+  - Why you steered the visual system away from flat boxes to frosted glassmorphic cards/dropdowns/modals, kept Overview + Search on one page, verified CSV subpath loading (`BASE_URL`), and disabled Vercel `ssoProtection` so evaluators can open the URL with no login.
+
+### 3. Submit on FileSure
+Open https://careers.filesure.in/project/send and submit:
+1. **Live URL:** `https://filesure-company-search-lake.vercel.app`
+2. **GitHub URL:** `https://github.com/manuu555/filesure-company-search`
+3. **AI Chats:** Verified inside `ai-chats/` in the repo (+ any ChatGPT share links if applicable)
+4. **Walkthrough Video:** Your recorded video
+
+Tell me if you want me to push a final `ai-chats/` update (or clean up `ui-screenshots/` locally) once you finish with ChatGPT!
+
+---
+
+## User (2026-12-30T11:54:05Z)
+
+while recording camera and voice mandatory or not and what i have to explain
+
+## Assistant (2026-12-30T11:54:27Z)
+
+### 1. Are camera and voice mandatory?
+
+**Yes.** FileSure’s instructions explicitly ask for all three:
+> *"Share your screen, turn your camera on, and talk us through it. About 5 minutes is enough, 10 at most."*  
+> *"Without the AI chats and the video, the project is not reviewed."*
+
+**Important rule from FileSure:** Do **not** write or read a full script (*"If you read from a script, we can’t take your project forward, because we can’t tell what you understand"*). Put short bullet keywords on paper next to you and explain naturally in your own words — pauses and simple English are completely fine.
+
+---
+
+### 2. Bullet Outline of What to Explain (~5–7 minutes total)
+
+Keep these short points handy rather than reading sentences word-for-word:
+
+1. **Live Demo as a Customer (1.5–2 min)** — open https://filesure-company-search-lake.vercel.app:
+   - **Landing / Empty state + Overview:** Show `"Start with a company name or CIN."`, 600 CSV records, 10 states, 4 statuses.
+   - **Exact CIN + Previous Name:** Search `U91543WB1991PTC100411` → opens `Quillon Agro India Private Limited`, click **View details** to show previous name `Everline Foods Pvt Ltd`, capital `₹4,74,00,000`, and **Copy CIN**.
+   - **Typo & Near-Twins:** Search `Chandka Textles` → finds `Chandika Textiles Private Limited`. Search `Agro` → show how table/cards show CIN, State, Status, and Incorporation Date so near-twins are easy to distinguish.
+   - **Filters & Responsive & Edge Cases:** Combine `Delhi` + `Active`, clear filters, type nonsense (`xyzzqwertycompany`) or >140 chars to show the `"No companies found."` recovery state, toggle Light/Dark mode, and briefly resize to mobile width (`390px`).
+
+2. **How the Parts Connect (1–1.5 min)** — trace one search without reading line-by-line code:
+   - Browser fetches [companies.csv](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/public/data/companies.csv) once on load via [companyDataService.ts](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/src/services/companyDataService.ts) + PapaParse, caches all `600` normalized rows.
+   - User query goes into [normalize.ts](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/src/lib/normalize.ts) (clamped at 140 chars, lowercased, whitespace/punctuation normalized, generic legal suffixes stripped into canonical tokens, CIN cleaned separately).
+   - [searchEngine.ts](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/src/lib/searchEngine.ts) scores matches across 6 priority tiers: Exact CIN → Exact name → Exact old name → Partial match → Fuse.js fuzzy name → Fuse.js fuzzy old name, then filters by state/status and syncs URL params (`?q=`).
+   - **What could go wrong & how we checked it:** Failed CSV load (shows Retry UI), generic words like `"Private Limited"` creating noisy fuzzy matches (handled by stripping corporate suffixes in `canonicalizeCompanyName`), and verified with Vitest (`23` unit/UI tests) + Playwright E2E tests.
+
+3. **Decisions Made (45 sec):**
+   - **Deterministic tiers before Fuse.js:** Chose strict priority tiers before fuzzy search (rather than only Fuse.js) so exact CINs and exact names always beat typos.
+   - **Client-side indexing & single-page flow:** For 600 rows, client-side search is instant with zero backend latency; kept `Company Search` and `Overview` in one smooth view with a centered details modal instead of heavy 3D clutter or separate pages.
+
+4. **How You Steered the AI + Real Examples Fixed (1.5–2 min)** — mention real moments from your prompts:
+   - **Visual & UI steering:** Rejected the boring first styling and unwanted 3D effects; gave a reference screenshot and steered the AI toward the blue glassmorphic theme, frosted dropdowns, status toggle pills, centered modal, and grounded footer.
+   - **Real bug you caught — `All statuses` empty view:** Earlier, clicking **All statuses** didn't display records below; after you flagged it, we wired explicit browse mode (`Browse all records` / `All statuses`) so users can browse the full directory cleanly.
+   - **Production / Deployment catch:** During audit & deploy, we caught a hardcoded root path (`/data/companies.csv` changed to Vite `BASE_URL`) and noticed Vercel automatically enabled `ssoProtection` on the new project — turning `ssoProtection` off and verifying HTTP `200` anonymously ensured evaluators can open the live link without signing in.
+
+---
+
+## User (2027-01-01T15:09:02Z)
+
+Use each chat’s Share button and paste that link, one on each line, up to 10. The address in your browser bar is private. Also save each chat as a Markdown file (.md) in a folder named ai-chats in your repository, with a chat-export browser extension. We don’t accept a project without it: we can’t always open share links, and a chat we can’t read counts as not sent
+
+## Assistant (2027-01-01T15:09:19Z)
+
+That text on FileSure’s form is referring to **web AI tools (ChatGPT / Claude.ai / Gemini web)** plus the `ai-chats/` folder rule. Here is exactly what to do for **both** ChatGPT (if you used it) and **Antigravity**:
+
+### 1. What to Paste in the "Share Links" Box (up to 10 lines)
+- **For any ChatGPT / Claude.ai web chats you used** (for example, if you uploaded the screenshots to ChatGPT):
+  - Open the chat in ChatGPT → click the **Share** button (top-right) → **Create link** → copy the `https://chatgpt.com/share/...` URL and paste one per line.
+  - **Do NOT** copy the URL from your browser address bar (`chatgpt.com/c/...`) — FileSure cannot open private `/c/...` URLs.
+- **For this Antigravity conversation:**
+  - Antigravity is a desktop coding agent (the *"Claude Code, Cursor or another editor"* case in FileSure’s instructions), so it does not have a public web Share link — the exported Markdown file inside `ai-chats/` satisfies it.
+  - If you didn’t use ChatGPT (or want to include Antigravity’s link too), you can include the public GitHub link to the verbatim Markdown export:
+    `https://github.com/manuu555/filesure-company-search/blob/main/ai-chats/session-transcript.md`
+
+---
+
+### 2. What Must Be Saved in `ai-chats/` Inside Your GitHub Repo
+- **Already pushed in `manuu555/filesure-company-search`:**
+  - [session-transcript.md](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ai-chats/session-transcript.md) (`2,044` lines, unedited verbatim Antigravity transcript up to commit `c810a21`)
+  - `ai-chats/session-transcript.jsonl`
+- **If you also used ChatGPT (or Claude.ai):**
+  - Use a browser extension (e.g., *ChatGPT Exporter* / *Save as Markdown*) to download each chat as a `.md` file, save it into `c:\Users\manoj\OneDrive\Desktop\FileSure - Smart Company Search\ai-chats\` (for example `chatgpt-ui-review.md`), and open the `.md` file once to verify your prompts appear in full.
+
+---
+
+### 3. Before You Submit
+Once you drop any ChatGPT `.md` export(s) into `ai-chats\` (or if you had none and just want the final GitHub/Vercel push steps added to [session-transcript.md](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ai-chats/session-transcript.md)), tell me **"push ai-chats"** and I will refresh `ai-chats/` and push only `ai-chats/` to `main` cleanly (keeping the local `ui-screenshots/` folder out of Git).
+
+---
+
+## User (2027-01-01T15:12:15Z)
+
+how to do this process
+
+## Assistant (2027-01-01T15:12:15Z)
+
+Follow these steps depending on whether you also used ChatGPT in your browser alongside Antigravity:
+
+---
+
+### If you ONLY used Antigravity (no ChatGPT/Claude.ai chats)
+1. Your full conversation is already exported in [session-transcript.md](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ai-chats/session-transcript.md) inside GitHub (`ai-chats/`).
+2. In FileSure’s form (`https://careers.filesure.in/project/send`), paste this public Markdown link in the chat links box:
+   `https://github.com/manuu555/filesure-company-search/blob/main/ai-chats/session-transcript.md`
+3. *(Optional)* Reply **`push ai-chats`** here if you want me to refresh `ai-chats/session-transcript.md` on GitHub so it includes these latest messages too.
+
+---
+
+### If you ALSO used ChatGPT (or Claude.ai) in your browser
+Do **Steps 1 → 3** for every chat you had for this project:
+
+#### Step 1: Get each public Share link (for the FileSure form)
+1. Open the conversation on `chatgpt.com`.
+2. Click the **Share** button in the top-right corner.
+3. Click **Create link** → **Copy link**.
+   - Check that the copied link starts with `https://chatgpt.com/share/...` (**not** `chatgpt.com/c/...`, which is private).
+4. Paste each `chatgpt.com/share/...` link on its own line in FileSure’s submission box (plus the Antigravity GitHub `.md` link above).
+
+#### Step 2: Save each chat as a `.md` file into `ai-chats\`
+1. Open the Chrome Web Store (`https://chromewebstore.google.com`) and install a Markdown chat-export extension (for example search **`ChatGPT Exporter`** or **`Save ChatGPT as Markdown`**).
+2. Go back to your ChatGPT tab and **refresh the page** (`Ctrl + R`).
+3. Click the extension’s **Export → Markdown (`.md`)** button.
+4. Move or save the downloaded `.md` file(s) into this exact folder:
+   `c:\Users\manoj\OneDrive\Desktop\FileSure - Smart Company Search\ai-chats\`
+   *(For example: `chatgpt-review.md`)*
+5. Open the saved `.md` file in Antigravity/Notepad and verify your own prompts appear in full (not cut off or empty).
+
+#### Step 3: Let me push the updated `ai-chats/` folder to GitHub
+- Once your `.md` file(s) are inside `ai-chats\`, reply **`push ai-chats`** here.
+- I will update [session-transcript.md](file:///c:/Users/manoj/OneDrive/Desktop/FileSure%20-%20Smart%20Company%20Search/ai-chats/session-transcript.md) and push only `ai-chats/` to `https://github.com/manuu555/filesure-company-search` (without pushing local `ui-screenshots/`).
+
+---
+
+### Final Form Fields Summary (`https://careers.filesure.in/project/send`)
+- **Live link:** `https://filesure-company-search-lake.vercel.app`
+- **GitHub repo:** `https://github.com/manuu555/filesure-company-search`
+- **AI chat links:** Your `https://chatgpt.com/share/...` link(s) + `https://github.com/manuu555/filesure-company-search/blob/main/ai-chats/session-transcript.md`
+- **Video:** Your 5–10 minute camera + screen + voice walkthrough (not read from a script)
+
+---
+
+## User (2027-01-01T15:13:12Z)
+
+where is ai chat links
+
+## Assistant (2027-01-01T15:13:12Z)
+
+It depends on which AI tool you are looking in:
+
+### 1. For **Antigravity** (this editor)
+Antigravity runs locally on your PC, so **there is no web Share button or `share/...` link** (just like Cursor or Claude Code). Instead, your full exported chat is stored publicly in your GitHub `ai-chats` folder:
+- **Direct link to your Antigravity chat `.md`:**  
+  `https://github.com/manuu555/filesure-company-search/blob/main/ai-chats/session-transcript.md`
+- **`ai-chats` folder on GitHub:**  
+  `https://github.com/manuu555/filesure-company-search/tree/main/ai-chats`
+
+*(You can paste the first link above into FileSure’s link field for your Antigravity session.)*
+
+---
+
+### 2. For **ChatGPT** (`chatgpt.com`) — if you used it
+Look in the **top-right corner** of your ChatGPT conversation window:
+1. Click the **Share** icon (**box with an upward arrow `↑` / "Share"**).
+2. Click **Create link** → **Copy link** (`https://chatgpt.com/share/...`).
+3. Paste that link into FileSure’s form (one link per line).
+
+*(Heads-up: ChatGPT sometimes blocks **Share links** on chats where you uploaded screenshots/images. If ChatGPT won’t let you create a Share link for a thread with uploaded images, use a browser Markdown exporter extension to save that chat as `.md` into `ai-chats\` so FileSure can still read it.)*
+
+---
+
+### Quick Summary of What to Paste in FileSure’s Box
+- Any `https://chatgpt.com/share/...` links from ChatGPT (one per line), **plus**
+- `https://github.com/manuu555/filesure-company-search/blob/main/ai-chats/session-transcript.md`
+
+If you save any ChatGPT `.md` file into `c:\Users\manoj\OneDrive\Desktop\FileSure - Smart Company Search\ai-chats\`, tell me **`push ai-chats`** and I’ll push it to GitHub right away.
+
+---
+
+## User (2027-01-01T15:22:51Z)
+
+give your self link create and link
